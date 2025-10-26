@@ -1,0 +1,10 @@
+NV01;Nguyen Van A;Nam;0901111111;Ha Noi;Nhan Vien
+NV02;Tran Thi B;Nu;0902222222;Hai Phong;Nhan Vien
+NV03;Le Van C;Nam;0903333333;Da Nang;Nhan Vien
+NV04;Pham Thi D;Nu;0904444444;Hue;Quan Ly
+NV05;Hoang Van E;Nam;0905555555;HCM;Nhan Vien
+NV06;Nguyen Thi F;Nu;0906666666;Ha Noi;Quan Ly
+NV07;Vu Van G;Nam;0907777777;Hai Duong;Nhan Vien
+NV08;Do Thi H;Nu;0908888888;Quang Ninh;Nhan Vien
+NV09;Dang Van I;Nam;0909999999;Thanh Hoa;Nhan Vien
+NV10;Bui Thi J;Nu;0910000000;Nam Dinh;Nhan Vien

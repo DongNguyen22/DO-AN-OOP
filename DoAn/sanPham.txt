@@ -1,0 +1,10 @@
+ThucAn;Ta002;com chien;150;45000;dia;mem;it cay
+ThucAn;Ta003;pho bo;200;40000;to;nong;dam da
+ThucAn;Ta004;banh mi thit;120;20000;ong;gion;khong cay
+ThucAn;Ta005;salad rau;100;30000;dia;tuoi;mat
+ThucAn;Ta006;sushi ca hoi;80;60000;Phann;ngon;tuoi
+ThucUong;Tu002;tra dao;250;20000;ly;0;500ml
+ThucUong;Tu003;cafe den;300;15000;ly;1;200ml
+ThucUong;Tu004;sua tuoi;180;12000;hop;1;220ml
+ThucUong;Tu005;nuoc ep tao;160;25000;chai;0;350ml
+ThucUong;Tu006;bia tuoi;400;30000;ly;1;500ml

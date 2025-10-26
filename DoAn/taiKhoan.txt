@@ -1,0 +1,16 @@
+admin123;admin123
+user01;pass01
+user02;pass02
+user03;pass03
+user04;pass04
+user05;pass05
+admin01;admin123
+admin02;admin456
+guest01;guest01
+guest02;guest02
+test01;test123
+concobebe123;yeuem07
+cinxhao01;hege
+xinchao;ngaymoi
+helo;word
+choaxin;234
